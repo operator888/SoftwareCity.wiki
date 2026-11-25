@@ -11,7 +11,11 @@ Contributions are welcome: parser fixes for real code, new detectors, fewer fals
 
 ## Before your first pull request: the CLA
 
-Software City is dual-licensed, so every contribution must be available under both licences. Agree once to the [Contributor Licence Agreement](https://github.com/operator888/SoftwareCity/blob/main/CLA.md) by ticking the box in the pull-request template, or by writing *"I agree to the Software City CLA"*. You keep the copyright in your work.
+Every contributor signs the [Contributor Licence Agreement](https://github.com/operator888/SoftwareCity/blob/main/CLA.md) once. When you open your first pull request, the **CLA Assistant** bot asks you to comment:
+
+> I have read the CLA Document and I hereby sign the CLA
+
+In short: your contribution becomes part of Software City and may be used in its free and paid editions; you receive no payment or revenue share for it; you keep the right to use your own code elsewhere. Pull requests without a signed CLA cannot be merged.
 
 ## Setting up
 
