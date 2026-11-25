@@ -31,7 +31,15 @@ It is **source-available**: you can read, run, change and share the code for non
 
 ## Can I fork it?
 
-Yes, for noncommercial purposes. Every copy and fork must keep the licence and its **Required Notice** credit lines naming the original author.
+Yes. Anyone may fork Software City and use the fork **free of charge for noncommercial purposes**. Every copy and fork must keep the licence and its **Required Notice** credit lines naming the original author.
+
+## Can I sell a fork, or a product built on Software City?
+
+Only with a **signed commercial licence agreement, before the first sale**. This covers selling a fork, a paid app or plugin, a course, or a hosted or subscription service that contains or is derived from Software City. For products that are sold, the fee is normally a **commission on each sale** (an agreed share of net revenue, reported quarterly). Email **theodoros@ecommercewebservices.de**; details in [COMMERCIAL.md](https://github.com/operator888/SoftwareCity/blob/main/COMMERCIAL.md).
+
+## If I contribute code, do I get a share of revenue?
+
+No. Contributions are made under the [Contributor Licence Agreement](https://github.com/operator888/SoftwareCity/blob/main/CLA.md): once merged, your code becomes part of Software City and may be used in its free and paid editions, without payment or revenue share. You keep the right to use your own code elsewhere.
 
 ## Can I use the name?
 
