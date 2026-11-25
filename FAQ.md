@@ -28,4 +28,4 @@ Not yet. VR flight through the city (WebXR, Meta Quest and SteamVR) is next on t
 The game built on this core: walk your city, triage the bugs and survive the Bug Swarm. It is a separate paid product on Steam (Early Access).
 
 ### Where do I ask something else?
-Open an [issue](https://github.com/operator888/SoftwareCity/issues).
+In [Discussions](https://github.com/operator888/SoftwareCity/discussions): Q&A for help, Ideas for suggestions, False positives for detector reports. Confirmed bugs with steps to reproduce go to [issues](https://github.com/operator888/SoftwareCity/issues/new/choose).
